@@ -2,7 +2,7 @@
 
 A simple project to practise contributing to open source.
 
-## Instalation
+## Installation
 
 Clone the repo and run the script:
 
@@ -20,6 +20,6 @@ Run the script to print a greeting:
 python hello.py
 ```
 
-## Contirbuting
+## Contributing
 
 Pull requests are welcome!
